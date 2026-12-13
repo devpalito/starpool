@@ -1,25 +1,27 @@
 {
  "version": 1,
- "updated_at": "2026-12-13T15:20:01+00:00",
+ "updated_at": "2026-12-13T15:50:29+00:00",
  "positions": {
   "eth-0x3416cf6c708da44db2624d63ea0aaef7113527c6": {
    "pool": "USDC / USDT",
    "chain": "Ethereum",
    "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6",
    "range": {
-    "lower": 0.976944,
-    "upper": 1.024454,
-    "width_pct": 4.75
+    "lower": 0.973112,
+    "upper": 1.020622,
+    "width_pct": 4.77
    },
-   "atr_at_open": 0.01047807299789474,
+   "atr_at_open": 0.01051835115421131,
    "opened_at": "2026-12-13T15:18:54+00:00",
-   "last_recheck_at": "2026-12-13T15:18:54+00:00",
+   "last_recheck_at": "2026-12-13T15:49:54+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797176997,
+   "last_alert_bucket": 249607,
+   "last_message_id": 432,
+   "alert_count": 1,
+   "last_price": 0.996867
   },
   "eth-0x73a38006d23517a1d383c88929b2014f8835b38b": {
    "pool": "tBTC / WBTC",
@@ -32,108 +34,120 @@
    },
    "atr_at_open": 0.01214433632834327,
    "opened_at": "2026-12-13T15:18:54+00:00",
-   "last_recheck_at": "2026-12-13T15:18:54+00:00",
+   "last_recheck_at": "2026-12-13T15:49:52+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797176994,
+   "last_alert_bucket": 249607,
+   "last_message_id": 431,
+   "alert_count": 1,
+   "last_price": 47854.005126
   },
   "eth-0x41a561b972039a9ccb975a4c17b84c9f95099e15": {
    "pool": "ADI / USDC",
    "chain": "Ethereum",
    "address": "0x41a561b972039a9ccb975a4c17b84c9f95099e15",
    "range": {
-    "lower": 6.744916,
-    "upper": 7.145472,
-    "width_pct": 5.77
+    "lower": 6.718819,
+    "upper": 7.119375,
+    "width_pct": 5.79
    },
-   "atr_at_open": 0.013736805244418294,
+   "atr_at_open": 0.01378861603666972,
    "opened_at": "2026-12-13T15:18:58+00:00",
-   "last_recheck_at": "2026-12-13T15:18:58+00:00",
+   "last_recheck_at": "2026-12-13T15:49:57+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177001,
+   "last_alert_bucket": 249607,
+   "last_message_id": 433,
+   "alert_count": 1,
+   "last_price": 6.919097
   },
   "eth-0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8": {
    "pool": "LINK / WETH",
    "chain": "Ethereum",
    "address": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
    "range": {
-    "lower": 6.98279,
-    "upper": 7.466476,
-    "width_pct": 6.69
+    "lower": 6.979563,
+    "upper": 7.471809,
+    "width_pct": 6.81
    },
-   "atr_at_open": 0.014252707132850265,
+   "atr_at_open": 0.014250630853516803,
    "opened_at": "2026-12-13T15:19:01+00:00",
-   "last_recheck_at": "2026-12-13T15:19:01+00:00",
+   "last_recheck_at": "2026-12-13T15:50:04+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177007,
+   "last_alert_bucket": 249607,
+   "last_message_id": 435,
+   "alert_count": 1,
+   "last_price": 7.225686
   },
   "eth-0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640": {
    "pool": "WETH / USDC",
    "chain": "Ethereum",
    "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
    "range": {
-    "lower": 1438.011391,
-    "upper": 1530.608609,
+    "lower": 1436.781391,
+    "upper": 1529.378609,
     "width_pct": 6.24
    },
-   "atr_at_open": 0.01250605139280686,
+   "atr_at_open": 0.012516423350633245,
    "opened_at": "2026-12-13T15:19:05+00:00",
-   "last_recheck_at": "2026-12-13T15:19:05+00:00",
+   "last_recheck_at": "2026-12-13T15:50:01+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177004,
+   "last_alert_bucket": 249607,
+   "last_message_id": 434,
+   "alert_count": 1,
+   "last_price": 1483.08
   },
   "eth-0x99ac8ca7087fa4a2a1fb6357269965a2014abc35": {
    "pool": "WBTC / USDC",
    "chain": "Ethereum",
    "address": "0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
    "range": {
-    "lower": 46548.062432,
-    "upper": 49430.630322,
-    "width_pct": 6.01
+    "lower": 46421.123186,
+    "upper": 49303.691076,
+    "width_pct": 6.02
    },
-   "atr_at_open": 0.011942011091810251,
+   "atr_at_open": 0.01197368333687476,
    "opened_at": "2026-12-13T15:19:08+00:00",
-   "last_recheck_at": "2026-12-13T15:19:08+00:00",
+   "last_recheck_at": "2026-12-13T15:50:07+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177011,
+   "last_alert_bucket": 249607,
+   "last_message_id": 436,
+   "alert_count": 1,
+   "last_price": 47862.407131
   },
   "eth-0x9db9e0e53058c89e5b94e29621a205198648425b": {
    "pool": "WBTC / USDT",
    "chain": "Ethereum",
    "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
    "range": {
-    "lower": 46426.455794,
-    "upper": 49360.143096,
+    "lower": 46395.56348,
+    "upper": 49329.250782,
     "width_pct": 6.13
    },
-   "atr_at_open": 0.012382839198165393,
+   "atr_at_open": 0.012390831578511041,
    "opened_at": "2026-12-13T15:19:12+00:00",
-   "last_recheck_at": "2026-12-13T15:19:12+00:00",
+   "last_recheck_at": "2026-12-13T15:50:11+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177014,
+   "last_alert_bucket": 249607,
+   "last_message_id": 437,
+   "alert_count": 1,
+   "last_price": 47862.407131
   },
   "base-0x00278697f1264852ef465b6cac9183639db22aa7": {
    "pool": "cbZEC / WETH",
@@ -222,51 +236,57 @@
    },
    "atr_at_open": 0.011740601979798537,
    "opened_at": "2026-12-13T15:19:29+00:00",
-   "last_recheck_at": "2026-12-13T15:19:29+00:00",
+   "last_recheck_at": "2026-12-13T15:50:15+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177017,
+   "last_alert_bucket": 249607,
+   "last_message_id": 438,
+   "alert_count": 1,
+   "last_price": 47810.798407
   },
   "eth-0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb": {
    "pool": "AAVE / WETH",
    "chain": "Ethereum",
    "address": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
    "range": {
-    "lower": 85.850043,
-    "upper": 95.043963,
-    "width_pct": 10.16
+    "lower": 85.764914,
+    "upper": 95.129092,
+    "width_pct": 10.35
    },
    "atr_at_open": 0.022641796610338803,
    "opened_at": "2026-12-13T15:19:33+00:00",
-   "last_recheck_at": "2026-12-13T15:19:33+00:00",
+   "last_recheck_at": "2026-12-13T15:50:18+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177021,
+   "last_alert_bucket": 249607,
+   "last_message_id": 439,
+   "alert_count": 1,
+   "last_price": 90.447003
   },
   "eth-0x4585fe77225b41b697c938b018e2ac67ac5a20c0": {
    "pool": "WBTC / WETH",
    "chain": "Ethereum",
    "address": "0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
    "range": {
-    "lower": 45984.437023,
-    "upper": 50039.894095,
-    "width_pct": 8.45
+    "lower": 45840.75954,
+    "upper": 49902.18854,
+    "width_pct": 8.48
    },
-   "atr_at_open": 0.016655466987027485,
+   "atr_at_open": 0.016729014805085426,
    "opened_at": "2026-12-13T15:19:36+00:00",
-   "last_recheck_at": "2026-12-13T15:19:36+00:00",
+   "last_recheck_at": "2026-12-13T15:50:21+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177025,
+   "last_alert_bucket": 249607,
+   "last_message_id": 440,
+   "alert_count": 1,
+   "last_price": 47871.47404
   },
   "base-0x04ecf751338812f20a9412ce51d40321ace7e7a1": {
    "pool": "ANTc / USDC",
@@ -292,19 +312,21 @@
    "chain": "Base",
    "address": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
    "range": {
-    "lower": 45465.935292,
-    "upper": 50068.563014,
-    "width_pct": 9.64
+    "lower": 45558.502123,
+    "upper": 50164.898791,
+    "width_pct": 9.62
    },
-   "atr_at_open": 0.01964362980124481,
+   "atr_at_open": 0.019620918442436373,
    "opened_at": "2026-12-13T15:19:43+00:00",
-   "last_recheck_at": "2026-12-13T15:19:43+00:00",
+   "last_recheck_at": "2026-12-13T15:50:25+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177029,
+   "last_alert_bucket": 249607,
+   "last_message_id": 441,
+   "alert_count": 1,
+   "last_price": 47861.700457
   },
   "eth-0x1d42064fc4beb5f8aaf85f4617ae8b3b5b8bd801": {
    "pool": "UNI / WETH",
@@ -383,5 +405,83 @@
    "last_alert_bucket": -1
   }
  },
- "history": []
+ "history": [
+  {
+   "ts": "2026-12-13T15:49:54+00:00",
+   "pool": "eth-0x73a38006d23517a1d383c88929b2014f8835b38b",
+   "action": "NEW POSITION",
+   "message_id": 431,
+   "chars": 641
+  },
+  {
+   "ts": "2026-12-13T15:49:57+00:00",
+   "pool": "eth-0x3416cf6c708da44db2624d63ea0aaef7113527c6",
+   "action": "NEW POSITION",
+   "message_id": 432,
+   "chars": 637
+  },
+  {
+   "ts": "2026-12-13T15:50:01+00:00",
+   "pool": "eth-0x41a561b972039a9ccb975a4c17b84c9f95099e15",
+   "action": "NEW POSITION",
+   "message_id": 433,
+   "chars": 629
+  },
+  {
+   "ts": "2026-12-13T15:50:04+00:00",
+   "pool": "eth-0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+   "action": "NEW POSITION",
+   "message_id": 434,
+   "chars": 638
+  },
+  {
+   "ts": "2026-12-13T15:50:07+00:00",
+   "pool": "eth-0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8",
+   "action": "NEW POSITION",
+   "message_id": 435,
+   "chars": 633
+  },
+  {
+   "ts": "2026-12-13T15:50:11+00:00",
+   "pool": "eth-0x99ac8ca7087fa4a2a1fb6357269965a2014abc35",
+   "action": "NEW POSITION",
+   "message_id": 436,
+   "chars": 643
+  },
+  {
+   "ts": "2026-12-13T15:50:14+00:00",
+   "pool": "eth-0x9db9e0e53058c89e5b94e29621a205198648425b",
+   "action": "NEW POSITION",
+   "message_id": 437,
+   "chars": 642
+  },
+  {
+   "ts": "2026-12-13T15:50:17+00:00",
+   "pool": "base-0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+   "action": "NEW POSITION",
+   "message_id": 438,
+   "chars": 633
+  },
+  {
+   "ts": "2026-12-13T15:50:21+00:00",
+   "pool": "eth-0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
+   "action": "NEW POSITION",
+   "message_id": 439,
+   "chars": 628
+  },
+  {
+   "ts": "2026-12-13T15:50:25+00:00",
+   "pool": "eth-0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
+   "action": "NEW POSITION",
+   "message_id": 440,
+   "chars": 643
+  },
+  {
+   "ts": "2026-12-13T15:50:29+00:00",
+   "pool": "base-0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+   "action": "NEW POSITION",
+   "message_id": 441,
+   "chars": 630
+  }
+ ]
 }
