@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-13T15:50:29+00:00",
+ "updated_at": "2026-12-13T16:03:11+00:00",
  "positions": {
   "eth-0x3416cf6c708da44db2624d63ea0aaef7113527c6": {
    "pool": "USDC / USDT",
@@ -98,14 +98,15 @@
    "atr_at_open": 0.012516423350633245,
    "opened_at": "2026-12-13T15:19:05+00:00",
    "last_recheck_at": "2026-12-13T15:50:01+00:00",
-   "status": "NEW POSITION",
+   "status": "IN RANGE",
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
    "last_alert_ts": 1797177004,
    "last_alert_bucket": 249607,
    "last_message_id": 434,
    "alert_count": 1,
-   "last_price": 1483.08
+   "last_price": 1481.19,
+   "last_checked": "2026-12-13T16:03:09+00:00"
   },
   "eth-0x99ac8ca7087fa4a2a1fb6357269965a2014abc35": {
    "pool": "WBTC / USDC",
@@ -237,14 +238,15 @@
    "atr_at_open": 0.011740601979798537,
    "opened_at": "2026-12-13T15:19:29+00:00",
    "last_recheck_at": "2026-12-13T15:50:15+00:00",
-   "status": "NEW POSITION",
+   "status": "IN RANGE",
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
    "last_alert_ts": 1797177017,
    "last_alert_bucket": 249607,
    "last_message_id": 438,
    "alert_count": 1,
-   "last_price": 47810.798407
+   "last_price": 47765.560431,
+   "last_checked": "2026-12-13T16:03:09+00:00"
   },
   "eth-0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb": {
    "pool": "AAVE / WETH",
@@ -352,19 +354,21 @@
    "chain": "Ethereum",
    "address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
    "range": {
-    "lower": 1439.856311,
-    "upper": 1529.363689,
-    "width_pct": 6.03
+    "lower": 1435.233145,
+    "upper": 1524.006855,
+    "width_pct": 6.0
    },
-   "atr_at_open": 0.011888163028866689,
+   "atr_at_open": 0.011928255710443071,
    "opened_at": "2026-12-13T15:19:50+00:00",
-   "last_recheck_at": "2026-12-13T15:19:50+00:00",
+   "last_recheck_at": "2026-12-13T16:03:09+00:00",
    "status": "NEW POSITION",
-   "pending_alert": true,
    "pending_action": "NEW POSITION",
    "last_action": "NEW POSITION",
-   "last_alert_ts": 0,
-   "last_alert_bucket": -1
+   "last_alert_ts": 1797177791,
+   "last_alert_bucket": 249608,
+   "last_message_id": 457,
+   "alert_count": 1,
+   "last_price": 1479.62
   },
   "eth-0x9aac67deef711d438ad711ae495b8cb43a6ee1a8": {
    "pool": "MNT / USDe",
@@ -482,6 +486,13 @@
    "action": "NEW POSITION",
    "message_id": 441,
    "chars": 630
+  },
+  {
+   "ts": "2026-12-13T16:03:11+00:00",
+   "pool": "eth-0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+   "action": "NEW POSITION",
+   "message_id": 457,
+   "chars": 633
   }
  ]
 }
