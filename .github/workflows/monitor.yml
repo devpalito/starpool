@@ -1,0 +1,71 @@
+name: StarPool monitor
+
+on:
+  schedule:
+    # every 2 hours, 5 minutes past the hour
+    - cron: '5 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      force_breach:
+        description: 'Simulate a range breach for the first pool (1)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: starpool-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        working-directory: .
+        run: python3 tests/test_analytics.py
+
+      - name: Monitor ranges and alert Telegram
+        working-directory: .
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STARPOOL_OUT_DIR: ${{ github.workspace }}/artifacts
+          FORCE_BREACH: ${{ github.event.inputs.force_breach }}
+        run: |
+          ARGS=""
+          if [ -n "$FORCE_BREACH" ]; then ARGS="--force-breach $FORCE_BREACH"; fi
+          python3 -m starpool monitor $ARGS
+
+      - name: Upload charts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: starpool-monitor-charts
+          path: artifacts/charts
+          if-no-files-found: ignore
+
+      - name: Commit state and reports
+        if: always()
+        run: |
+          git config user.name "starpool-bot"
+          git config user.email "starpool-bot@users.noreply.github.com"
+          git add state/positions.json reports || true
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "chore: monitor run $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
