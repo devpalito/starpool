@@ -63,7 +63,7 @@ def cached_get(url: str, params: dict | None = None, ttl: int = DEFAULT_TTL,
                     wait = float(retry_after) if retry_after else 20.0 * (attempt + 1)
                 except ValueError:
                     wait = 20.0 * (attempt + 1)
-                wait = min(wait, 90.0)
+                wait = min(max(wait, 15.0), 90.0)
                 last = "HTTP 429 rate limited"
                 if attempt < attempts - 1:
                     print(f"    . 429 from {url.split('/')[2]} - waiting {wait:.0f}s "
@@ -85,6 +85,19 @@ def cached_get(url: str, params: dict | None = None, ttl: int = DEFAULT_TTL,
         except (requests.RequestException, ValueError) as exc:  # network / json
             last = str(exc)[:200]
             time.sleep(1.5 * (attempt + 1))
+
+    # Stale-if-error: a fresh CI runner has no cache, but a previous run may have
+    # committed one. Serving slightly old candles beats dropping the pool.
+    if path.exists():
+        try:
+            blob = json.loads(path.read_text())
+            if blob.get("body") is not None:
+                age = (time.time() - blob.get("ts", 0)) / 60.0
+                print(f"    ! {url.split('/')[2]}: serving cached data ({age:.0f} min old) "
+                      f"after {last}", flush=True)
+                return blob["body"]
+        except (ValueError, OSError):
+            pass
     raise SourceError(f"GET {url} failed: {last}")
 
 

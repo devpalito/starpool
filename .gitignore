@@ -1,6 +1,5 @@
 __pycache__/
 *.pyc
-state/cache/
 state/last_scan.json
 state/last_monitor.json
 state/last_report.json
