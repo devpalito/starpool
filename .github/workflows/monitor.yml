@@ -10,6 +10,10 @@ on:
         description: 'Simulate a range breach for the first pool (1)'
         required: false
         default: ''
+      chat_id:
+        description: 'Optional chat id override when the TELEGRAM_CHAT_ID secret is not set yet'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -36,7 +40,7 @@ jobs:
       - name: Preflight Telegram secrets
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || github.event.inputs.chat_id }}
         run: |
           python3 - <<'EOF'
           import json,os,urllib.request,urllib.error
@@ -71,7 +75,7 @@ jobs:
         working-directory: .
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || github.event.inputs.chat_id }}
           STARPOOL_OUT_DIR: ${{ github.workspace }}/artifacts
           # hard per-run send cap; override with a repo variable if desired
           MAX_ALERTS_PER_RUN: ${{ vars.MAX_ALERTS_PER_RUN || 12 }}
