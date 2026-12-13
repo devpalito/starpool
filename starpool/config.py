@@ -103,6 +103,15 @@ CHART_CANDLES = 30              # 5 days of 4h candles
 # ---------------------------------------------------------------- telegram
 TELEGRAM_API = "https://api.telegram.org"
 CAPTION_LIMIT = 1024
+
+# Delivery safety: Telegram allows ~20 messages/minute per chat. Proactive
+# throttle (seconds between sends) + a hard per-run cap so a cold start on an
+# empty state can never burst the whole watchlist into the chat.
+MIN_SEND_INTERVAL = float(os.environ.get("STARPOOL_MIN_SEND_INTERVAL", 3.5))
+MAX_ALERTS_PER_RUN = int(os.environ.get("MAX_ALERTS_PER_RUN", 12))
+SEND_MAX_ATTEMPTS = int(os.environ.get("STARPOOL_SEND_MAX_ATTEMPTS", 3))
+DEFAULT_RETRY_AFTER = 5.0        # fallback when a 429 omits retry_after
+MAX_RETRY_AFTER = 60.0           # never sleep longer than this on a 429
 UNISWAP_POOL_URL = "https://app.uniswap.org/explore/pools/{network}/{address}"
 GECKO_POOL_URL = "https://www.geckoterminal.com/{network}/pools/{address}"
 

@@ -60,10 +60,19 @@ def cmd_monitor(args) -> int:
     print(f"\nChecked {summary['positions_checked']} positions: "
           f"{summary['new_positions']} new, {summary['reranges']} re-range, "
           f"{summary['in_range']} in range, {summary['suppressed']} suppressed, "
-          f"{summary['alerts_sent']} sent.")
+          f"{summary['alerts_sent']} sent, "
+          f"{summary.get('alerts_deferred', 0)} deferred (cap "
+          f"{summary.get('max_alerts_per_run')}).")
     if summary["sent_message_ids"]:
         print("message_ids:", summary["sent_message_ids"])
+    if summary.get("failed_pools"):
+        print(f"failed pools ({len(summary['failed_pools'])}):",
+              [f["pool"] for f in summary["failed_pools"]])
     print("Report: reports/monitor-latest.md")
+    # non-zero only when every pool failed (total outage, not one bad pool)
+    if summary["positions_checked"] and len(summary["failed_pools"]) >= summary["positions_checked"]:
+        print("ERROR: every pool failed in this run")
+        return 1
     return 0
 
 

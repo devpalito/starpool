@@ -35,7 +35,9 @@ jobs:
 
       - name: Unit tests
         working-directory: .
-        run: python3 tests/test_analytics.py
+        run: |
+          python3 tests/test_analytics.py
+          python3 tests/test_telegram.py
 
       - name: Monitor ranges and alert Telegram
         working-directory: .
@@ -43,6 +45,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           STARPOOL_OUT_DIR: ${{ github.workspace }}/artifacts
+          # hard per-run send cap; override with a repo variable if desired
+          MAX_ALERTS_PER_RUN: ${{ vars.MAX_ALERTS_PER_RUN || 12 }}
           FORCE_BREACH: ${{ github.event.inputs.force_breach }}
         run: |
           ARGS=""

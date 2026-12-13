@@ -4,6 +4,7 @@ from __future__ import annotations
 import html
 import json
 import os
+import time
 from pathlib import Path
 from typing import Any
 
@@ -14,6 +15,14 @@ from . import config as C
 
 class TelegramError(RuntimeError):
     pass
+
+
+class TelegramRateLimited(TelegramError):
+    """Telegram answered HTTP 429; carries the retry_after hint in seconds."""
+
+    def __init__(self, message: str, retry_after: float = 0.0):
+        super().__init__(message)
+        self.retry_after = float(retry_after or 0.0)
 
 
 def _env(name: str) -> str | None:
@@ -114,6 +123,28 @@ def build_caption(pos: dict, action: str, reasons: list[str] | None = None,
 
 
 # ---------------------------------------------------------------- transport
+_last_send_ts = 0.0
+
+
+def reset_throttle() -> None:
+    """Test/CLI hook: forget the last send time."""
+    global _last_send_ts
+    _last_send_ts = 0.0
+
+
+def _throttle() -> None:
+    """Space sends at least MIN_SEND_INTERVAL seconds apart (proactive limit)."""
+    global _last_send_ts
+    interval = C.MIN_SEND_INTERVAL
+    if interval <= 0:
+        return
+    now = time.monotonic()
+    wait = _last_send_ts + interval - now
+    if wait > 0:
+        time.sleep(wait)
+    _last_send_ts = time.monotonic()
+
+
 def _call(method: str, data: dict, files: dict | None = None) -> dict:
     tok = token()
     if not tok:
@@ -132,35 +163,64 @@ def _call(method: str, data: dict, files: dict | None = None) -> dict:
         raise TelegramError(f"{method} returned non-JSON (HTTP {resp.status_code})")
     if not body.get("ok"):
         desc = body.get("description", "unknown error")
+        params = body.get("parameters") or {}
+        retry_after = params.get("retry_after")
+        if resp.status_code == 429 or body.get("error_code") == 429:
+            raise TelegramRateLimited(
+                f"{method} rate limited: {desc} (HTTP 429, retry_after={retry_after})",
+                retry_after if retry_after is not None else C.DEFAULT_RETRY_AFTER)
         raise TelegramError(f"{method} failed: {desc} (HTTP {resp.status_code})")
     return body["result"]
 
 
+def _send_with_retry(method: str, make_call, *, attempts: int | None = None) -> dict:
+    """Throttle, then call; on a 429 honour retry_after and retry (bounded)."""
+    attempts = attempts or C.SEND_MAX_ATTEMPTS
+    last: TelegramRateLimited | None = None
+    for attempt in range(1, attempts + 1):
+        _throttle()
+        try:
+            return make_call()
+        except TelegramRateLimited as exc:
+            last = exc
+            if attempt >= attempts:
+                raise
+            wait = exc.retry_after or C.DEFAULT_RETRY_AFTER
+            wait = max(0.0, min(float(wait), C.MAX_RETRY_AFTER))
+            time.sleep(wait + 0.5)
+    # unreachable, but keeps type checkers happy
+    raise last if last else TelegramError(f"{method} failed")
+
+
 def send_photo(path: Path, caption: str, target: str | None = None) -> dict:
-    with open(path, "rb") as fh:
-        return _call("sendPhoto", {
-            "chat_id": target or chat_id(),
-            "caption": caption,
-            "parse_mode": "HTML",
-        }, files={"photo": (Path(path).name, fh, "image/png")})
+    def _attempt() -> dict:
+        with open(path, "rb") as fh:
+            return _call("sendPhoto", {
+                "chat_id": target or chat_id(),
+                "caption": caption,
+                "parse_mode": "HTML",
+            }, files={"photo": (Path(path).name, fh, "image/png")})
+    return _send_with_retry("sendPhoto", _attempt)
 
 
 def send_message(text: str, target: str | None = None) -> dict:
-    return _call("sendMessage", {
+    return _send_with_retry("sendMessage", lambda: _call("sendMessage", {
         "chat_id": target or chat_id(),
         "text": text,
         "parse_mode": "HTML",
         "disable_web_page_preview": "true",
-    })
+    }))
 
 
 def send_document(path: Path, caption: str = "", target: str | None = None) -> dict:
-    with open(path, "rb") as fh:
-        return _call("sendDocument", {
-            "chat_id": target or chat_id(),
-            "caption": caption[:C.CAPTION_LIMIT],
-            "parse_mode": "HTML",
-        }, files={"document": (Path(path).name, fh, "text/markdown")})
+    def _attempt() -> dict:
+        with open(path, "rb") as fh:
+            return _call("sendDocument", {
+                "chat_id": target or chat_id(),
+                "caption": caption[:C.CAPTION_LIMIT],
+                "parse_mode": "HTML",
+            }, files={"document": (Path(path).name, fh, "text/markdown")})
+    return _send_with_retry("sendDocument", _attempt)
 
 
 # ---------------------------------------------------------------- audit trail
