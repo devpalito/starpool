@@ -19,7 +19,7 @@ UA = {"User-Agent": "StarPool/1.0 (+https://github.com/devpalito/starpool)"}
 DEFILLAMA_POOLS = "https://yields.llama.fi/pools"
 GECKO = "https://api.geckoterminal.com/api/v2"
 DEFAULT_TTL = 600
-MIN_GECKO_INTERVAL = 2.6  # seconds between calls (~23/min, free tier is 30/min)
+MIN_GECKO_INTERVAL = 3.2  # seconds between calls (~19/min, free tier is 30/min)
 
 _last_gecko_call = 0.0
 
@@ -53,12 +53,22 @@ def cached_get(url: str, params: dict | None = None, ttl: int = DEFAULT_TTL,
             pass
 
     last = None
-    for attempt in range(3):
+    attempts = 5
+    for attempt in range(attempts):
         try:
             resp = requests.get(url, params=params, headers=UA, timeout=30)
             if resp.status_code == 429:
-                time.sleep(15 * (attempt + 1))
+                retry_after = resp.headers.get("Retry-After")
+                try:
+                    wait = float(retry_after) if retry_after else 20.0 * (attempt + 1)
+                except ValueError:
+                    wait = 20.0 * (attempt + 1)
+                wait = min(wait, 90.0)
                 last = "HTTP 429 rate limited"
+                if attempt < attempts - 1:
+                    print(f"    . 429 from {url.split('/')[2]} - waiting {wait:.0f}s "
+                          f"(attempt {attempt + 1}/{attempts})", flush=True)
+                    time.sleep(wait)
                 continue
             if resp.status_code != 200:
                 last = f"HTTP {resp.status_code}: {resp.text[:160]}"

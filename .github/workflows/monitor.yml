@@ -105,7 +105,8 @@ jobs:
           fi
           git commit -m "chore: monitor run $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4 5; do
-            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+            git rebase --abort 2>/dev/null || true
+            if git pull --rebase -X theirs --no-edit origin main && git push origin HEAD:main; then
               echo "state pushed"; exit 0
             fi
             sleep 5
