@@ -1,50 +1,46 @@
 # StarPool monitor run
 
-- Run at: 2026-12-14T12:05:58+00:00
+- Run at: 2026-12-14T14:04:59+00:00
 - Positions checked: 18
 - NEW POSITION: 0
-- RE-RANGE: 12
-- IN RANGE (silent): 6
+- RE-RANGE: 11
+- IN RANGE (silent): 7
 - Suppressed by 2h dedupe: 0
 - Alerts sent: 11
 - Alerts deferred by cap (12): 0
-- Pools that failed: 1
-  - ANTc / USDC: sendPhoto transport error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 
 | Pool | Chain | Action | Price | Old range | New range | Message id |
 |------|-------|--------|-------|-----------|-----------|------------|
-| ADI / USDC | Ethereum | IN RANGE | 6.933 | 6.754 - 7.139 | 6.748 - 7.118 | - |
-| LINK / WETH | Ethereum | IN RANGE | 7.208 | 6.98 - 7.472 | 6.995 - 7.422 | - |
-| USDC / USDT | Ethereum | IN RANGE | 0.9979 | 0.9731 - 1.021 | 0.9736 - 1.022 | - |
-| cbBTC / USDC | Base | RE-RANGE | 4.694e+04 | 4.524e+04 - 4.928e+04 | 4.481e+04 - 4.906e+04 | 523 |
-| UNI / WETH | Ethereum | IN RANGE | 3.999 | 3.83 - 4.154 | 3.823 - 4.174 | - |
-| WBTC / WETH | Ethereum | IN RANGE | 4.693e+04 | 4.584e+04 - 4.99e+04 | 4.522e+04 - 4.864e+04 | - |
-| WETH / USDC | Ethereum | RE-RANGE | 1,455 | 1,447 - 1,522 | 1,412 - 1,497 | 524 |
-| WBTC / WETH | Ethereum | IN RANGE | 4.695e+04 | 4.599e+04 - 4.859e+04 | 4.57e+04 - 4.82e+04 | - |
-| WETH / DAI | Ethereum | RE-RANGE | 1,455 | 1,455 - 1,517 | 1,419 - 1,492 | 525 |
-| WETH / USDC | Ethereum | RE-RANGE | 1,453 | 1,437 - 1,529 | 1,408 - 1,498 | 526 |
-| WETH / USDT | Ethereum | RE-RANGE | 1,455 | 1,438 - 1,509 | 1,413 - 1,496 | 527 |
-| cbBTC / WETH | Base | RE-RANGE | 4.692e+04 | 4.611e+04 - 4.841e+04 | 4.565e+04 - 4.819e+04 | 528 |
-| WBTC / USDC | Ethereum | RE-RANGE | 4.686e+04 | 4.603e+04 - 4.842e+04 | 4.56e+04 - 4.812e+04 | 529 |
-| WBTC / USDT | Ethereum | RE-RANGE | 4.694e+04 | 4.604e+04 - 4.841e+04 | 4.564e+04 - 4.824e+04 | 530 |
-| WETH / USDC | Ethereum | RE-RANGE | 1,453 | 1,430 - 1,506 | 1,409 - 1,497 | 531 |
-| AAVE / WETH | Ethereum | RE-RANGE | 89.83 | 87.25 - 95.46 | 85.62 - 94.03 | 532 |
-| ANTc / USDC | Base | RE-RANGE | 118.9 | 111.2 - 126.1 | 111.4 - 126.5 | - |
-| NVDAc / USDC | Base | RE-RANGE | 127.9 | 123.2 - 133.4 | 122.4 - 133.4 | 533 |
+| WETH / DAI | Ethereum | IN RANGE | 1,456 | 1,419 - 1,492 | 1,420 - 1,492 | - |
+| cbBTC / WETH | Base | IN RANGE | 4.687e+04 | 4.565e+04 - 4.819e+04 | 4.567e+04 - 4.806e+04 | - |
+| WETH / USDC | Ethereum | IN RANGE | 1,454 | 1,408 - 1,498 | 1,408 - 1,499 | - |
+| LINK / WETH | Ethereum | IN RANGE | 7.229 | 6.98 - 7.472 | 7.017 - 7.441 | - |
+| cbBTC / USDC | Base | RE-RANGE | 4.692e+04 | 4.481e+04 - 4.906e+04 | 4.48e+04 - 4.905e+04 | 534 |
+| USDC / USDT | Ethereum | IN RANGE | 0.9978 | 0.9731 - 1.021 | 0.9726 - 1.023 | - |
+| WBTC / WETH | Ethereum | IN RANGE | 4.7e+04 | 4.584e+04 - 4.99e+04 | 4.523e+04 - 4.876e+04 | - |
+| WBTC / WETH | Ethereum | IN RANGE | 4.687e+04 | 4.599e+04 - 4.859e+04 | 4.555e+04 - 4.819e+04 | - |
+| WETH / USDC | Ethereum | RE-RANGE | 1,456 | 1,412 - 1,497 | 1,413 - 1,499 | 535 |
+| WETH / USDT | Ethereum | RE-RANGE | 1,456 | 1,413 - 1,496 | 1,415 - 1,498 | 536 |
+| WBTC / USDC | Ethereum | RE-RANGE | 4.697e+04 | 4.56e+04 - 4.812e+04 | 4.572e+04 - 4.822e+04 | 537 |
+| WBTC / USDT | Ethereum | RE-RANGE | 4.697e+04 | 4.564e+04 - 4.824e+04 | 4.571e+04 - 4.823e+04 | 538 |
+| ADI / USDC | Ethereum | RE-RANGE | 6.953 | 6.754 - 7.139 | 6.762 - 7.143 | 539 |
+| WETH / USDC | Ethereum | RE-RANGE | 1,454 | 1,409 - 1,497 | 1,408 - 1,500 | 540 |
+| AAVE / WETH | Ethereum | RE-RANGE | 89.64 | 85.62 - 94.03 | 85.37 - 93.92 | 541 |
+| UNI / WETH | Ethereum | RE-RANGE | 4.027 | 3.83 - 4.154 | 3.85 - 4.205 | 542 |
+| ANTc / USDC | Base | RE-RANGE | 116.9 | 111.4 - 126.5 | 109.3 - 124.5 | 543 |
+| NVDAc / USDC | Base | RE-RANGE | 128 | 122.4 - 133.4 | 122.7 - 133.4 | 544 |
 
 ## Why each action fired
 
 - **cbBTC / USDC** - outlook flipped bearish
-- **WETH / USDC** - price within 20% of width of lower edge (0.52%); outlook flipped bearish
-- **WETH / DAI** - price within 20% of width of lower edge (0.04%); outlook flipped bearish
-- **WETH / USDC** - price within 20% of width of lower edge (1.12%); outlook flipped bearish
+- **WETH / USDC** - outlook flipped bearish
 - **WETH / USDT** - outlook flipped bearish
-- **cbBTC / WETH** - outlook flipped bearish
 - **WBTC / USDC** - outlook flipped bearish
 - **WBTC / USDT** - outlook flipped bearish
+- **ADI / USDC** - outlook flipped bearish
 - **WETH / USDC** - outlook flipped bearish
 - **AAVE / WETH** - outlook flipped bearish
-- **ANTc / USDC** - outlook flipped bearish
+- **UNI / WETH** - outlook flipped bearish
 - **NVDAc / USDC** - outlook flipped bearish
 
 ---
