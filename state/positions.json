@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-14T02:01:28+00:00",
+ "updated_at": "2026-12-14T03:50:09+00:00",
  "positions": {
   "eth-0x3416cf6c708da44db2624d63ea0aaef7113527c6": {
    "pool": "USDC / USDT",
@@ -21,8 +21,8 @@
    "last_alert_bucket": 249607,
    "last_message_id": 432,
    "alert_count": 1,
-   "last_price": 1.001196,
-   "last_checked": "2026-12-14T02:01:02+00:00"
+   "last_price": 0.996582,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0x73a38006d23517a1d383c88929b2014f8835b38b": {
    "pool": "tBTC / WBTC",
@@ -58,15 +58,15 @@
    "atr_at_open": 0.012591933498644898,
    "opened_at": "2026-12-13T15:18:58+00:00",
    "last_recheck_at": "2026-12-14T02:01:17+00:00",
-   "status": "RE-RANGE",
+   "status": "IN RANGE",
    "pending_action": "NEW POSITION",
    "last_action": "RE-RANGE",
    "last_alert_ts": 1797213681,
    "last_alert_bucket": 249613,
    "last_message_id": 498,
    "alert_count": 2,
-   "last_price": 6.946699,
-   "last_checked": "2026-12-13T23:17:43+00:00"
+   "last_price": 6.946383,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8": {
    "pool": "LINK / WETH",
@@ -87,8 +87,8 @@
    "last_alert_bucket": 249607,
    "last_message_id": 435,
    "alert_count": 1,
-   "last_price": 7.223317,
-   "last_checked": "2026-12-14T02:01:02+00:00"
+   "last_price": 7.276212,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640": {
    "pool": "WETH / USDC",
@@ -109,8 +109,8 @@
    "last_alert_bucket": 249607,
    "last_message_id": 434,
    "alert_count": 1,
-   "last_price": 1469.25,
-   "last_checked": "2026-12-14T02:01:02+00:00"
+   "last_price": 1470.77,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0x99ac8ca7087fa4a2a1fb6357269965a2014abc35": {
    "pool": "WBTC / USDC",
@@ -131,29 +131,29 @@
    "last_alert_bucket": 249607,
    "last_message_id": 436,
    "alert_count": 1,
-   "last_price": 47367.686088,
-   "last_checked": "2026-12-14T02:01:02+00:00"
+   "last_price": 47278.450583,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0x9db9e0e53058c89e5b94e29621a205198648425b": {
    "pool": "WBTC / USDT",
    "chain": "Ethereum",
    "address": "0x9db9e0e53058c89e5b94e29621a205198648425b",
    "range": {
-    "lower": 46395.56348,
-    "upper": 49329.250782,
-    "width_pct": 6.13
+    "lower": 46076.934115,
+    "upper": 48619.636559,
+    "width_pct": 5.37
    },
-   "atr_at_open": 0.012390831578511041,
+   "atr_at_open": 0.010948066031295276,
    "opened_at": "2026-12-13T15:19:12+00:00",
-   "last_recheck_at": "2026-12-13T15:50:11+00:00",
-   "status": "IN RANGE",
+   "last_recheck_at": "2026-12-14T03:50:03+00:00",
+   "status": "RE-RANGE",
    "pending_action": "NEW POSITION",
-   "last_action": "NEW POSITION",
-   "last_alert_ts": 1797177014,
-   "last_alert_bucket": 249607,
-   "last_message_id": 437,
-   "alert_count": 1,
-   "last_price": 47354.120349,
+   "last_action": "RE-RANGE",
+   "last_alert_ts": 1797220205,
+   "last_alert_bucket": 249613,
+   "last_message_id": 502,
+   "alert_count": 2,
+   "last_price": 47348.285337,
    "last_checked": "2026-12-14T02:01:02+00:00"
   },
   "base-0x00278697f1264852ef465b6cac9183639db22aa7": {
@@ -197,29 +197,29 @@
    "last_alert_bucket": 249608,
    "last_message_id": 462,
    "alert_count": 1,
-   "last_price": 1469.48,
-   "last_checked": "2026-12-14T02:01:02+00:00"
+   "last_price": 1469.46,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "base-0x60661b315553eb81872deea9a66d567cf0ccd33b": {
    "pool": "NVDAc / USDC",
    "chain": "Base",
    "address": "0x60661b315553eb81872deea9a66d567cf0ccd33b",
    "range": {
-    "lower": 121.9262,
-    "upper": 133.735878,
-    "width_pct": 9.24
+    "lower": 122.482122,
+    "upper": 133.279376,
+    "width_pct": 8.44
    },
-   "atr_at_open": 0.018367265645402395,
+   "atr_at_open": 0.017068262092257817,
    "opened_at": "2026-12-13T15:19:22+00:00",
-   "last_recheck_at": "2026-12-13T16:13:29+00:00",
-   "status": "IN RANGE",
+   "last_recheck_at": "2026-12-14T03:50:06+00:00",
+   "status": "RE-RANGE",
    "pending_action": "NEW POSITION",
-   "last_action": "NEW POSITION",
-   "last_alert_ts": 1797178411,
-   "last_alert_bucket": 249608,
-   "last_message_id": 466,
-   "alert_count": 1,
-   "last_price": 126.279176,
+   "last_action": "RE-RANGE",
+   "last_alert_ts": 1797220209,
+   "last_alert_bucket": 249613,
+   "last_message_id": 503,
+   "alert_count": 2,
+   "last_price": 127.880749,
    "last_checked": "2026-12-14T02:01:28+00:00"
   },
   "base-0x824ed9d2f9ca65636eba5a89d3bc3c9fe7cc3f9a": {
@@ -263,8 +263,8 @@
    "last_alert_bucket": 249607,
    "last_message_id": 438,
    "alert_count": 1,
-   "last_price": 47550.350575,
-   "last_checked": "2026-12-14T02:01:04+00:00"
+   "last_price": 47568.68851,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb": {
    "pool": "AAVE / WETH",
@@ -306,8 +306,8 @@
    "last_alert_bucket": 249607,
    "last_message_id": 440,
    "alert_count": 1,
-   "last_price": 47443.484074,
-   "last_checked": "2026-12-14T02:01:04+00:00"
+   "last_price": 47433.242124,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "base-0x04ecf751338812f20a9412ce51d40321ace7e7a1": {
    "pool": "ANTc / USDC",
@@ -426,34 +426,35 @@
    "atr_at_open": 0.010386000698758283,
    "opened_at": "2026-12-13T15:19:57+00:00",
    "last_recheck_at": "2026-12-14T02:01:21+00:00",
-   "status": "RE-RANGE",
+   "status": "IN RANGE",
    "pending_action": "NEW POSITION",
    "last_action": "RE-RANGE",
    "last_alert_ts": 1797213684,
    "last_alert_bucket": 249613,
    "last_message_id": 499,
    "alert_count": 5,
-   "last_price": 1467.91
+   "last_price": 1471.06,
+   "last_checked": "2026-12-14T03:50:01+00:00"
   },
   "eth-0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8": {
    "pool": "WETH / DAI",
    "chain": "Ethereum",
    "address": "0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8",
    "range": {
-    "lower": 1448.413521,
-    "upper": 1506.606479,
-    "width_pct": 3.94
+    "lower": 1439.046373,
+    "upper": 1503.493627,
+    "width_pct": 4.38
    },
-   "atr_at_open": 0.008098083938518172,
+   "atr_at_open": 0.009325276801674718,
    "opened_at": "2026-12-13T17:21:06+00:00",
-   "last_recheck_at": "2026-12-13T21:07:19+00:00",
-   "status": "IN RANGE",
+   "last_recheck_at": "2026-12-14T03:50:01+00:00",
+   "status": "RE-RANGE",
    "last_action": "RE-RANGE",
-   "last_alert_ts": 1797196043,
-   "last_alert_bucket": 249610,
-   "last_message_id": 483,
-   "alert_count": 3,
-   "last_price": 1466.83,
+   "last_alert_ts": 1797220202,
+   "last_alert_bucket": 249613,
+   "last_message_id": 501,
+   "alert_count": 4,
+   "last_price": 1471.27,
    "last_checked": "2026-12-14T02:01:02+00:00"
   },
   "base-0x8e740d5fa742b763cd82159894b9919ed57e4f70": {
@@ -862,6 +863,27 @@
    "action": "RE-RANGE",
    "message_id": 500,
    "chars": 685
+  },
+  {
+   "ts": "2026-12-14T03:50:02+00:00",
+   "pool": "eth-0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8",
+   "action": "RE-RANGE",
+   "message_id": 501,
+   "chars": 687
+  },
+  {
+   "ts": "2026-12-14T03:50:05+00:00",
+   "pool": "eth-0x9db9e0e53058c89e5b94e29621a205198648425b",
+   "action": "RE-RANGE",
+   "message_id": 502,
+   "chars": 695
+  },
+  {
+   "ts": "2026-12-14T03:50:09+00:00",
+   "pool": "base-0x60661b315553eb81872deea9a66d567cf0ccd33b",
+   "action": "RE-RANGE",
+   "message_id": 503,
+   "chars": 687
   }
  ]
 }
