@@ -1,45 +1,45 @@
 # StarPool monitor run
 
-- Run at: 2026-12-20T04:52:15+00:00
-- Positions checked: 19
+- Run at: 2026-12-20T07:01:36+00:00
+- Positions checked: 18
 - NEW POSITION: 0
-- RE-RANGE: 10
+- RE-RANGE: 9
 - IN RANGE (silent): 9
 - Suppressed by 2h dedupe: 0
-- Alerts sent: 10
+- Alerts sent: 9
 - Alerts deferred by cap (12): 0
 
 | Pool | Chain | Action | Price | Old range | New range | Message id |
 |------|-------|--------|-------|-----------|-----------|------------|
-| USDC / USDT | Ethereum | IN RANGE | 1.004 | 0.9731 - 1.021 | 0.9781 - 1.03 | - |
-| WETH / USDC | Ethereum | IN RANGE | 1,546 | 1,488 - 1,636 | 1,476 - 1,616 | - |
-| AAVE / WETH | Ethereum | IN RANGE | 94.97 | 91.14 - 99.69 | 90.25 - 99.69 | - |
-| cbBTC / WETH | Base | IN RANGE | 4.633e+04 | 4.453e+04 - 4.897e+04 | 4.427e+04 - 4.838e+04 | - |
-| ADI / USDC | Ethereum | IN RANGE | 6.978 | 6.769 - 7.135 | 6.814 - 7.142 | - |
-| wstETH / WETH | Ethereum | IN RANGE | 1,935 | 1,846 - 2,037 | 1,848 - 2,022 | - |
-| WETH / USDT | Ethereum | IN RANGE | 1,547 | 1,477 - 1,626 | 1,480 - 1,614 | - |
-| LINK / WETH | Ethereum | RE-RANGE | 7.852 | 7.486 - 8.123 | 7.568 - 8.137 | 1354 |
-| WETH / USDC | Ethereum | RE-RANGE | 1,545 | 1,475 - 1,626 | 1,477 - 1,613 | 1355 |
-| WBTC / WETH | Ethereum | RE-RANGE | 4.64e+04 | 4.475e+04 - 4.865e+04 | 4.444e+04 - 4.836e+04 | 1356 |
-| WBTC / WETH | Ethereum | IN RANGE | 4.64e+04 | 4.536e+04 - 4.93e+04 | 4.465e+04 - 4.815e+04 | - |
-| WBTC / USDT | Ethereum | IN RANGE | 4.642e+04 | 4.47e+04 - 4.875e+04 | 4.457e+04 - 4.826e+04 | - |
-| WETH / USDC | Ethereum | RE-RANGE | 1,546 | 1,475 - 1,627 | 1,477 - 1,615 | 1357 |
-| UNI / WETH | Ethereum | RE-RANGE | 4.48 | 4.195 - 4.701 | 4.248 - 4.712 | 1358 |
-| cbBTC / USDC | Base | RE-RANGE | 4.637e+04 | 4.376e+04 - 4.951e+04 | 4.378e+04 - 4.897e+04 | 1359 |
-| WETH / DAI | Ethereum | RE-RANGE | 1,546 | 1,483 - 1,620 | 1,485 - 1,607 | 1360 |
-| NVDAc / WETH | Base | RE-RANGE | 139.8 | 134.4 - 146.6 | 134.4 - 145.3 | 1361 |
-| ANTc / USDC | Base | RE-RANGE | 154.8 | 140.6 - 171.5 | 139.8 - 169.7 | 1362 |
-| NVDAc / USDC | Base | RE-RANGE | 140.2 | 132.5 - 148.2 | 133.4 - 147 | 1363 |
+| LINK / WETH | Ethereum | IN RANGE | 7.87 | 7.568 - 8.137 | 7.576 - 8.164 | - |
+| USDC / USDT | Ethereum | IN RANGE | 0.9955 | 0.9731 - 1.021 | 0.9689 - 1.022 | - |
+| WETH / USDC | Ethereum | IN RANGE | 1,547 | 1,488 - 1,636 | 1,475 - 1,619 | - |
+| ADI / USDC | Ethereum | IN RANGE | 6.912 | 6.769 - 7.135 | 6.744 - 7.08 | - |
+| cbBTC / WETH | Base | IN RANGE | 4.633e+04 | 4.453e+04 - 4.897e+04 | 4.425e+04 - 4.84e+04 | - |
+| wstETH / WETH | Ethereum | IN RANGE | 1,943 | 1,846 - 2,037 | 1,854 - 2,031 | - |
+| WETH / USDT | Ethereum | IN RANGE | 1,550 | 1,477 - 1,626 | 1,481 - 1,618 | - |
+| WBTC / USDC | Ethereum | RE-RANGE | 4.654e+04 | 4.458e+04 - 4.886e+04 | 4.455e+04 - 4.854e+04 | 1364 |
+| WBTC / USDT | Ethereum | IN RANGE | 4.658e+04 | 4.47e+04 - 4.875e+04 | 4.469e+04 - 4.846e+04 | - |
+| WBTC / WETH | Ethereum | IN RANGE | 4.673e+04 | 4.536e+04 - 4.93e+04 | 4.495e+04 - 4.852e+04 | - |
+| WBTC / WETH | Ethereum | RE-RANGE | 4.659e+04 | 4.444e+04 - 4.836e+04 | 4.458e+04 - 4.86e+04 | 1365 |
+| UNI / WETH | Ethereum | RE-RANGE | 4.457 | 4.248 - 4.712 | 4.225 - 4.688 | 1366 |
+| cbBTC / USDC | Base | RE-RANGE | 4.65e+04 | 4.378e+04 - 4.897e+04 | 4.388e+04 - 4.912e+04 | 1367 |
+| WETH / USDC | Ethereum | RE-RANGE | 1,547 | 1,477 - 1,615 | 1,476 - 1,618 | 1368 |
+| WETH / DAI | Ethereum | RE-RANGE | 1,551 | 1,485 - 1,607 | 1,489 - 1,613 | 1369 |
+| AAVE / WETH | Ethereum | RE-RANGE | 95.41 | 91.14 - 99.69 | 91.09 - 99.74 | 1370 |
+| NVDAc / WETH | Base | RE-RANGE | 140.8 | 134.4 - 145.3 | 135.3 - 146.4 | 1371 |
+| ANTc / USDC | Base | RE-RANGE | 154.8 | 139.8 - 169.7 | 139.8 - 169.9 | 1372 |
 
 ## Why each action fired
 
-- **LINK / WETH** - outlook flipped bearish
-- **WETH / USDC** - outlook flipped bearish
 - **WBTC / WETH** - outlook flipped bearish
-- **WETH / USDC** - outlook flipped bearish
 - **UNI / WETH** - outlook flipped bearish
 - **cbBTC / USDC** - outlook flipped bearish
+- **WETH / USDC** - outlook flipped bearish
 - **WETH / DAI** - outlook flipped bearish
+- **AAVE / WETH** - outlook flipped bearish
+- **NVDAc / WETH** - outlook flipped bearish
+- **ANTc / USDC** - outlook flipped bearish
 
 ---
 
